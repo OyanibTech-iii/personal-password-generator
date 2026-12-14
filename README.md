@@ -1,4 +1,5 @@
 # PPGA (Personal Password Generator App)
+<img width="1920" height="1039" alt="image" src="https://github.com/user-attachments/assets/b34d7063-213a-48ea-a987-803e66037049" />
 
 A client-side **React + Vite (TypeScript)** strong password generator built around a structured **`6 + 4 + 2 + salt`** concatenation model, backed by the Web Crypto API (`crypto.getRandomValues` and `crypto.subtle`) with an iOS/macOS-inspired frosted glass interface.
 
