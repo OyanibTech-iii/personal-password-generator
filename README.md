@@ -166,3 +166,14 @@ Crack-time estimates model an offline brute-force cluster testing $10^{10}$ gues
 - **Zero Persistence**: Generated passwords and session history live only in React state and an in-memory `Set<string>`. Closing or refreshing the tab clears everything immediately.
 - **No External API Calls**: All cryptographic operations run locally inside the browser's Web Crypto engine.
 - **Clipboard Hygiene**: Copy actions write only when explicitly triggered by the user.
+
+---
+
+## Deployment (GitHub Pages)
+
+Automated deployment is configured in `.github/workflows/deploy.yml`:
+
+1. Every push to `main` runs `npm ci`, `npm test`, and `npm run build` with `base: '/personal-password-generator/'`.
+2. In your GitHub repository, go to **Settings > Pages** and set **Build and deployment > Source** to **GitHub Actions**.
+3. Once the workflow succeeds, the live site is served at:
+   `https://oyanibtech-iii.github.io/personal-password-generator/`
