@@ -178,6 +178,10 @@ export function App() {
               />
             </div>
           </main>
+
+          <footer className="app-footer">
+            <span>© {new Date().getFullYear()} pacificooyanibiii</span>
+          </footer>
         </div>
       </div>
 

@@ -1194,3 +1194,94 @@ button {
   background: #ff5b52;
   color: #ffffff;
 }
+
+/* Browser Extension Popup Layout (460px compact luxury view) */
+html.is-extension-popup,
+html.is-extension-popup body {
+  width: 460px;
+  min-height: 0;
+  max-height: 600px;
+  overflow-y: auto;
+  overflow-x: hidden;
+}
+
+html.is-extension-popup .desktop-stage {
+  min-height: 0;
+  padding: 0;
+}
+
+html.is-extension-popup .mac-window {
+  max-width: none;
+  border-radius: 0;
+  border: none;
+  box-shadow: none;
+}
+
+html.is-extension-popup .mac-window::before {
+  display: none;
+}
+
+html.is-extension-popup .window-body {
+  padding: 0.85rem;
+}
+
+html.is-extension-popup .main-grid {
+  grid-template-columns: 1fr;
+  gap: 0.85rem;
+}
+
+html.is-extension-popup .stack-col {
+  gap: 0.85rem;
+}
+
+html.is-extension-popup .glass-card {
+  padding: 1rem;
+  border-radius: 18px;
+}
+
+html.is-extension-popup .password-vault-box {
+  padding: 0.9rem 1rem;
+  min-height: 64px;
+}
+
+html.is-extension-popup .password-value {
+  font-size: 1.18rem;
+}
+
+html.is-extension-popup .segment-breakdown {
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+}
+
+html.is-extension-popup .segment-cell:nth-child(3) {
+  border-left: none;
+}
+
+html.is-extension-popup .segment-cell:nth-child(n + 3) {
+  border-top: 1px solid var(--border-hairline);
+}
+
+html.is-extension-popup .checks-grid {
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+}
+
+html.is-extension-popup .history-list {
+  max-height: 210px;
+}
+
+/* Footer */
+.app-footer {
+  margin-top: 1.35rem;
+  padding-top: 0.95rem;
+  border-top: 1px solid var(--border-hairline);
+  text-align: center;
+  font-size: 0.74rem;
+  font-weight: 500;
+  letter-spacing: 0.015em;
+  color: var(--text-muted);
+}
+
+html.is-extension-popup .app-footer {
+  margin-top: 0.9rem;
+  padding-top: 0.75rem;
+  font-size: 0.7rem;
+}

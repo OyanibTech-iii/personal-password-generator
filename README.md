@@ -57,6 +57,21 @@ npm run build
 npm run preview
 ```
 
+### Browser Extension Build (Free Personal Use)
+
+Build a 100% offline Manifest V3 browser extension into `dist-extension/`:
+
+```bash
+npm run build:extension
+```
+
+To install it on your own browser for free (Chrome, Edge, Brave, Arc, or Opera):
+
+1. Open `chrome://extensions` (or `edge://extensions` / `brave://extensions`).
+2. Turn on **Developer mode** (top-right toggle).
+3. Click **Load unpacked** and select the `dist-extension` folder inside this project.
+4. Pin **PPGA** to your browser toolbar and click its icon anytime to open the compact popup generator.
+
 ### Running Tests
 
 ```bash
